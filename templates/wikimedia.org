@@ -891,7 +891,6 @@ superset         1D IN CNAME dyna.wikimedia.org.
 superset-next    1D IN CNAME dyna.wikimedia.org.
 transparency     1D IN CNAME dyna.wikimedia.org.
 transparency-archive 1D IN CNAME dyna.wikimedia.org.
-search           1D IN CNAME dyna.wikimedia.org.
 shop             1D IN CNAME dyna.wikimedia.org.
 soundlogo        1H IN CNAME wikimediasoundlogo.go-vip.net.
 spiderpig        1D IN CNAME dyna.wikimedia.org.
