@@ -361,6 +361,14 @@ $INCLUDE netbox/8.0.e.f.0.0.0.a.0.8.c.e.2.0.a.2.ip6.arpa
 $ORIGIN 9.0.e.f.0.0.0.a.@Z
 $INCLUDE netbox/9.0.e.f.0.0.0.a.0.8.c.e.2.0.a.2.ip6.arpa
 
+; Vlan 1156 - cloud-xlink12-eqiad - 2a02:ec80:a000:fe0a::/64
+$ORIGIN a.0.e.f.0.0.0.a.@Z
+$INCLUDE netbox/a.0.e.f.0.0.0.a.0.8.c.e.2.0.a.2.ip6.arpa
+
+; Vlan 1158 - cloud-xlink14-eqiad - 2a02:ec80:a000:fe0b::/64
+$ORIGIN b.0.e.f.0.0.0.a.@Z
+$INCLUDE netbox/b.0.e.f.0.0.0.a.0.8.c.e.2.0.a.2.ip6.arpa
+
 ; WMCS Eqiad CloudSW Loopbacks - 2a02:ec80:a000:ffff::/64
 $ORIGIN f.f.f.f.0.0.0.a.@Z
 $INCLUDE netbox/f.f.f.f.0.0.0.a.0.8.c.e.2.0.a.2.ip6.arpa
