@@ -688,6 +688,7 @@ opensearch-toolhub-test         1H  IN CNAME    k8s-ingress-dse.svc.eqiad.wmnet.
 opensearch-ttmserver            1H  IN CNAME    k8s-ingress-dse.svc.eqiad.wmnet.
 opensearch-ttmserver-test       1H  IN CNAME    k8s-ingress-dse.svc.eqiad.wmnet.
 postgresql-superset-metrics     1H  IN CNAME    k8s-ingress-dse.svc.eqiad.wmnet.
+research-tools                  1H  IN CNAME    k8s-ingress-dse.svc.eqiad.wmnet.
 spark-history                   1H  IN CNAME    k8s-ingress-dse.svc.eqiad.wmnet.
 spark-history-test              1H  IN CNAME    k8s-ingress-dse.svc.eqiad.wmnet.
 superset                        1H  IN CNAME    k8s-ingress-dse.svc.eqiad.wmnet.
@@ -1099,6 +1100,7 @@ opensearch-toolhub-test 300 IN CNAME k8s-ingress-dse-aa.discovery.wmnet.
 opensearch-ttmserver    300 IN CNAME k8s-ingress-dse-aa.discovery.wmnet.
 opensearch-ttmserver-test   300 IN CNAME k8s-ingress-dse-aa.discovery.wmnet.
 postgresql-superset-metrics 300 IN CNAME k8s-ingress-dse-aa.discovery.wmnet.
+research-tools          300 IN CNAME k8s-ingress-dse.discovery.wmnet.
 spark-history           300 IN CNAME k8s-ingress-dse.discovery.wmnet.
 spark-history-next      300 IN CNAME k8s-ingress-dse.discovery.wmnet.
 superset                300 IN CNAME k8s-ingress-dse.discovery.wmnet.

@@ -914,6 +914,7 @@ zarcillo         1D IN CNAME dyna.wikimedia.org.
 wikitech-static  5M  IN A        3.126.27.158 ; wmf-zone-validator-ignore=MISSING_PTR_FOR_NAME_AND_IP
 labtesthorizon   1D IN CNAME dyna.wikimedia.org.
 matomo-next      1D IN CNAME dyna.wikimedia.org.
+research-tools   1D IN CNAME dyna.wikimedia.org.
 
 ; T318804 - Redirect status page with ncredir in case app services are down.
 status          1D IN CNAME ncredir-lb.wikimedia.org.
